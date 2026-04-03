@@ -1,0 +1,50 @@
+{
+  "1": {
+    "inputs": {
+      "num_colors": 8,
+      "image_width": 1024,
+      "image": [
+        "2",
+        0
+      ]
+    },
+    "class_type": "ImageColorPaletteAnalyzer",
+    "_meta": {
+      "title": "🎨 Image Color Palette Analyzer"
+    }
+  },
+  "2": {
+    "inputs": {
+      "image": "ComfyUI_00011_ (2).png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "加载图像"
+    }
+  },
+  "3": {
+    "inputs": {
+      "images": [
+        "1",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "预览图像"
+    }
+  },
+  "4": {
+    "inputs": {
+      "text_0": "#171410: 17.63%\n#542615: 17.57%\n#8c4929: 16.47%\n#3b463d: 12.59%\n#c59c8d: 9.72%\n#6e6c55: 9.35%\n#e2c5b8: 8.97%\n#c3703e: 7.71%",
+      "text": [
+        "1",
+        1
+      ]
+    },
+    "class_type": "ShowText|pysssss",
+    "_meta": {
+      "title": "Show Text 🐍"
+    }
+  }
+}
