@@ -1,5 +1,7 @@
 # ComfyUI-Color-Palette
 
+<img width="1156" height="549" alt="图示" src="https://github.com/user-attachments/assets/4ab557b2-b4fd-43b2-bb26-fee55fc40ded" />
+
 A custom node for ComfyUI that extracts the main color palette from an uploaded image and calculates the percentage of each color.
 
 ## Installation
